@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-11-29T00:12:46+09:00",
+ "updated_kst": "2026-11-30T00:12:45+09:00",
  "collectors": [
   {
    "name": "reports",
@@ -10,7 +10,7 @@
   {
    "name": "calendar",
    "items": 14,
-   "last_kst": "2026-11-29T00:12:46+09:00"
+   "last_kst": "2026-11-30T00:12:45+09:00"
   }
  ],
  "missed": []
