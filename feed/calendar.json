@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-01T00:12:43+09:00",
+ "updated_kst": "2026-12-02T00:12:44+09:00",
  "events": [
   {
    "company": "Chefs' Warehouse",
@@ -179,6 +179,32 @@
    "status": "scheduled"
   },
   {
+   "company": "Bidcorp",
+   "ticker": "BID.JO",
+   "type": "earnings",
+   "period": null,
+   "date": "2027-02-25",
+   "confirmed": false,
+   "official": false,
+   "source_url": "https://finance.yahoo.com/quote/BID.JO/",
+   "consensus_snapshot": false,
+   "report_slug": null,
+   "status": "scheduled"
+  },
+  {
+   "company": "Sodexo",
+   "ticker": "SW.PA",
+   "type": "earnings",
+   "period": null,
+   "date": "2027-04-03",
+   "confirmed": true,
+   "official": false,
+   "source_url": "https://finance.yahoo.com/quote/SW.PA/",
+   "consensus_snapshot": false,
+   "report_slug": null,
+   "status": "scheduled"
+  },
+  {
    "company": "Compass Group",
    "ticker": "CPG.L",
    "type": "earnings",
@@ -187,6 +213,19 @@
    "confirmed": true,
    "official": false,
    "source_url": "https://finance.yahoo.com/quote/CPG.L/",
+   "consensus_snapshot": false,
+   "report_slug": null,
+   "status": "scheduled"
+  },
+  {
+   "company": "Elior",
+   "ticker": "ELIOR.PA",
+   "type": "earnings",
+   "period": null,
+   "date": "2027-05-21",
+   "confirmed": true,
+   "official": false,
+   "source_url": "https://finance.yahoo.com/quote/ELIOR.PA/",
    "consensus_snapshot": false,
    "report_slug": null,
    "status": "scheduled"
