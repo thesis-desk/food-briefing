@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-07T00:12:42+09:00",
+ "generated_kst": "2026-12-08T00:12:44+09:00",
  "reports": [
   {
    "slug": "korean-foodservice-going-global",
@@ -467,7 +467,7 @@
   }
  ],
  "calendar": {
-  "updated_kst": "2026-12-07T00:12:42+09:00",
+  "updated_kst": "2026-12-08T00:12:44+09:00",
   "path": "calendar.json"
  }
 }
